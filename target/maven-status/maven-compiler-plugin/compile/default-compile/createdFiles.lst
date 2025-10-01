@@ -1,6 +1,6 @@
-com/example/broadcast/client/BroadcastClient$2.class
-com/example/broadcast/BroadcastServerApplication.class
-com/example/broadcast/client/BroadcastClient.class
-com/example/broadcast/client/BroadcastClient$1.class
-com/example/broadcast/config/WebSocketConfig.class
-com/example/broadcast/controller/ChatController.class
+com\example\broadcast\BroadcastServerApplication.class
+com\example\broadcast\client\BroadcastClient$2.class
+com\example\broadcast\controller\ChatController.class
+com\example\broadcast\config\WebSocketConfig.class
+com\example\broadcast\client\BroadcastClient$1.class
+com\example\broadcast\client\BroadcastClient.class

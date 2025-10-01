@@ -16,8 +16,8 @@ import org.springframework.web.socket.messaging.WebSocketStompClient;
 
 public class BroadcastClient {
 
-    public static void startClient() throws ExecutionException, InterruptedException {
-        String url = "ws://localhost:8080/chat";
+    public static void startClient(String host, int port) throws ExecutionException, InterruptedException {
+        String url = "ws://" + host + ":" + port + "/chat";
 
         WebSocketStompClient stompClient = new WebSocketStompClient(new StandardWebSocketClient());
         stompClient.setMessageConverter(new StringMessageConverter());
@@ -53,6 +53,7 @@ public class BroadcastClient {
         }
 
         session.disconnect();
+        System.out.println("👋 Disconnected.");
     }
 }
 
